@@ -4,19 +4,19 @@ import { useState } from "react";
 
 const categories = [
   { id: "all", name: "All", icon: "🍽️" },
-  { id: "burger", name: "Burgers", icon: "🍔" },
+  { id: "burgers", name: "Burgers", icon: "🍔" },
   { id: "pizza", name: "Pizza", icon: "🍕" },
   { id: "sushi", name: "Sushi", icon: "🍣" },
   { id: "mexican", name: "Mexican", icon: "🌮" },
   { id: "chinese", name: "Chinese", icon: "🥡" },
   { id: "indian", name: "Indian", icon: "🍛" },
-  { id: "salad", name: "Salads", icon: "🥗" },
-  { id: "dessert", name: "Desserts", icon: "🍰" },
+  { id: "salads", name: "Salads", icon: "🥗" },
+  { id: "desserts", name: "Desserts", icon: "🍰" },
   { id: "drinks", name: "Drinks", icon: "🥤" },
 ];
 
 interface CategoryBarProps {
-  onCategoryChange?: (categoryId: string) => void;
+  onCategoryChange: (categoryId: string) => void;
 }
 
 export function CategoryBar({ onCategoryChange }: CategoryBarProps) {
