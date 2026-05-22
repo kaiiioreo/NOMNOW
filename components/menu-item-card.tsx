@@ -27,11 +27,12 @@ export function MenuItemCard({ item, onAddToCart }: MenuItemCardProps) {
       <div className="relative aspect-[4/3] bg-muted overflow-hidden">
         {item.image_url ? (
           <Image
-            src={item.image_url}
-            alt={item.name}
-            fill
-            className="object-cover group-hover:scale-105 transition-transform duration-300"
-          />
+  src={item.image_url}
+  alt={item.name}
+  fill
+  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+  className="object-cover group-hover:scale-105 transition-transform duration-300"
+/>
         ) : (
           <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-accent/50 to-primary/20">
             <span className="text-4xl">🍽️</span>
